@@ -1,1 +1,1 @@
-#This is my course registration system using Django
+# This is my course registration system using Django
